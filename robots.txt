@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duythuccao.github.io/sitemap.xml
