@@ -1,240 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Thuc Cao - Portfolio</title>
-    <!-- UPDATED: Added link to your favicon -->
-    <link rel="icon" type="image/png" href="TC Logo.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            color: #333333;
-            font-family: 'Inter', sans-serif;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-        .section-title {
-            border-bottom: 2px solid #ff4081;
-            padding-bottom: 0.5rem;
-            display: inline-block;
-        }
-        .nav-link-active {
-            color: #ff4081 !important;
-            background-color: #e5e7eb !important; /* A slightly darker gray for active link */
-        }
-        .fade-in-up {
-            animation: fadeInUp 0.6s ease-out forwards;
-        }
-        .fade-in-scale {
-            animation: fadeInScale 0.6s ease-out forwards;
-        }
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeInScale {
-            from { opacity: 0; transform: scale(0.95); }
-            to { opacity: 1; transform: scale(1); }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thuc Cao | Data Science Associate</title>
+<meta name="description" content="Thuc Cao is a Data Science Associate at 3Kalo Texas Corp who builds forecasting and risk models in Python, SQL and R, and tests them out of sample.">
+<link rel="canonical" href="https://duythuccao.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://duythuccao.github.io/">
+<meta property="og:title" content="Thuc Cao | Data Science Associate">
+<meta property="og:description" content="Forecasting and risk models in Python, SQL and R, tested out of sample.">
+<meta property="og:image" content="https://duythuccao.github.io/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Thuc Cao","jobTitle":"Data Science Associate","url":"https://duythuccao.github.io/","worksFor":{"@type":"Organization","name":"3Kalo Texas Corp"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Rutgers University"},{"@type":"CollegeOrUniversity","name":"Edmonds College"}],"sameAs":["https://github.com/DuyThucCao","https://www.linkedin.com/in/thucduycao/"]}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1230);--ink:light-dark(#12183a,#eceefb);--soft:light-dark(#4b5273,#b4bbdd);--tint:light-dark(#eef1ff,#151c47);--line:light-dark(#cfd5f0,#2d3670);--link:light-dark(#1f37b5,#aebcff);--field:#1b2f9e;--coral:#ffa58a}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1200px;margin-inline:auto}
+.v{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;color:#12183a;padding:12px;z-index:2}
+h1{font-size:clamp(44px,8vw,92px);line-height:.98;font-weight:700;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+.hero{background:var(--field);color:#fff;padding-block:0 clamp(32px,4vw,56px)}
+.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:14px clamp(28px,5vw,64px);font-weight:500}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:700}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;align-items:end}
+.lead{font-size:clamp(20px,2.2vw,26px);line-height:1.35;max-width:32em;text-wrap:pretty}
+.sub{margin-top:12px;color:#d3daff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btns a{display:flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid #8fa0f5;border-radius:4px;text-decoration:none;font-weight:600}
+.btns a:hover{background:#fff;color:#1b2f9e}.btns a:first-child{background:#fff;color:#1b2f9e;border-color:#fff}.btns a:first-child:hover{background:var(--coral);border-color:var(--coral);color:#12183a}
+figure{margin-top:clamp(32px,4vw,56px)}
+.plot{position:relative;height:clamp(230px,34vw,400px);margin-left:44px}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plot path{fill:none;vector-effect:non-scaling-stroke}
+.lv span{position:absolute;right:100%;margin-right:10px;transform:translateY(-50%);font-size:14px;color:#d3daff;white-space:nowrap}
+.tk{position:relative;height:24px;margin:10px 0 0 44px;font-size:14px;color:#d3daff}.tk span{position:absolute;white-space:nowrap}
+figcaption{margin-top:14px;max-width:46em;color:#d3daff}figcaption b{color:var(--coral)}figcaption strong{color:#fff}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:44px 48px}
+article{display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--ink);padding-top:16px}
+.fig{line-height:1.35;font-weight:500}.fig b{display:block;font-size:clamp(44px,5vw,60px);line-height:1.05;letter-spacing:-.03em;color:var(--link)}
+.tools{color:var(--soft);font-size:15px;margin-top:auto}
+.go{display:flex;gap:22px;font-weight:600}.go a{display:inline-flex;align-items:center;min-height:44px}
+.tint{background:var(--tint)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:10px 48px;padding-block:24px;border-top:1px solid var(--line)}
+.job p{color:var(--soft)}ul{padding-left:1.1em}li+li{margin-top:8px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+dt{font-weight:700}dd{color:var(--soft);margin-bottom:18px}
+.end{background:var(--field);color:#fff}.end a{color:#fff}.end h2{margin-bottom:12px}
+.end p{max-width:40em}.mail{display:inline-block;font-size:clamp(20px,3.4vw,36px);font-weight:700;margin-block:18px 26px;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){.top,.job,.two{grid-template-columns:minmax(0,1fr)}nav{gap:0 18px}nav a:first-child{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero,.end{background:#fff;color:#000}.btns,nav{display:none}}
+</style>
 </head>
-<body class="min-h-screen flex flex-col bg-gray-50">
-
-  <header class="bg-white shadow-md sticky top-0 z-50"> 
-   <div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
-    <nav class="flex items-center justify-between h-16"> 
-     <div>
-      <a href="#hero" id="nav-hero" class="text-xl font-bold text-gray-800">Thuc Cao</a> 
-     </div> 
-     <ul class="flex space-x-2 sm:space-x-4"> 
-      <li><a href="#about" id="nav-about" class="text-black hover:underline font-medium px-3 py-2 rounded-md text-sm sm:text-base transition-all duration-300 inline-block hover:scale-105 hover:bg-gray-200">About</a></li> 
-      <li><a href="#resume" id="nav-resume" class="text-black hover:underline font-medium px-3 py-2 rounded-md text-sm sm:text-base transition-all duration-300 inline-block hover:scale-105 hover:bg-gray-200">Resume</a></li> 
-      <li><a href="#contact" id="nav-contact" class="text-black hover:underline font-medium px-3 py-2 rounded-md text-sm sm:text-base transition-all duration-300 inline-block hover:scale-105 hover:bg-gray-200">Contact</a></li> 
-     </ul> 
-    </nav> 
-   </div> 
-  </header> 
-
-  <!-- Main Content --> 
-  <main role="main" class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow"> 
-   <!-- HOME --> 
-   <section id="section-hero" class="fade-in-up"> 
-    <section class="pt-12 pb-8 md:pt-20 md:pb-16"> 
-     <div class="flex flex-col md:flex-row items-start justify-center gap-8 md:gap-12">
-        <!-- Left Column -->
-        <!-- UPDATED: Removed fractional widths to let content define size -->
-        <div class="w-full md:w-auto text-center md:text-left fade-in-scale flex-shrink-0">
-            <img src="https://placehold.co/150x150/E0E0E0/333333?text=Thuc+Cao" alt="Thuc Cao profile picture" class="w-56 h-56 rounded-full shadow-lg object-cover mx-auto md:mx-0" /> 
-            <div class="mt-6 fade-in-up" style="animation-delay: 0.2s;">
-                <h1 class="text-3xl font-bold text-gray-800 uppercase tracking-wider">Thuc Cao</h1>
-                <p class="text-sm text-gray-500 mt-2">duythuccao@outlook.com</p>
-            </div>
-        </div>
-        <!-- Right Column -->
-        <!-- UPDATED: Removed fractional widths and let max-width control the size -->
-        <div class="w-full bg-white border border-gray-200 rounded-lg p-12 shadow-sm fade-in-up max-w-4xl" style="animation-delay: 0.4s;">
-            <h2 class="text-2xl font-bold text-gray-800 uppercase tracking-widest">Welcome | Chào Mừng</h2>
-            <hr class="my-4 border-gray-300"/>
-            <!-- UPDATED: New welcome text -->
-            <div class="text-gray-700 space-y-4">
-                <p> 
-                    <p>
-                        <i>"Deep in most of us is a potential for greatness or the potential to inspire greatness."</i>
-                    </p>
-                    </p>
-                    Welcome to my website. Feel free to learn more <a href="#about" class="text-blue-600 hover:underline nav-internal">about me</a>, or browse through my <a href="#resume" class="text-blue-600 hover:underline nav-internal">resume</a>. 
-                </p> 
-                <p> 
-                    I am actively seeking research, internship, and full-time opportunities in Data Science, Applied Statistics, or Financial Economics where I can contribute to meaningful and impactful work.  If you believe I may be a good fit for your team or project, please <a href="#contact" class="text-blue-600 hover:underline nav-internal">contact</a> me via email.
-                </p>
-            </div>
-        </div>
-     </div> 
-    </section> 
-   </section> 
-    
-   <!-- ABOUT --> 
-   <section id="section-about" class="hidden py-12 md:py-16 fade-in-up bg-white rounded-lg shadow-sm p-8"> 
-    <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6 section-title">About Me</h2> 
-    <div class="space-y-4 text-gray-700"> 
-     <p> 
-        I am a Senior student at Rutgers University with a strong interest in data, statistics, and economics. My background includes coursework and projects involving Python, R, SQL, Excel, and data visualization tools. I am passionate about solving real-world problems using data and eager to continue learning and collaborating on impactful research.
-     </p> 
-     <p> 
-        Outside of my academic pursuits, I lead an active lifestyle. I enjoy hiking and playing sports such as tennis, badminton, and table tennis <span class="ml-1 inline-block align-middle">🙂</span>
-     </p> 
-     <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-2">Technical Skills</h3> 
-     <ul class="list-disc list-inside space-y-1"> 
-      <li>Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)</li> 
-      <li>R (dplyr, ggplot2, tidyverse, Shiny)</li> 
-      <li>SQL (, MySQL)</li> 
-      <li>Excel (PivotTables, VLOOKUP, Advanced Formulas, VBA)</li> 
-      <li>Data Visualization (Tableau, Power BI)</li> 
-     </ul> 
-    </div> 
-   </section> 
-
-   <!-- RESUME -->
-        <section id="section-resume" class="hidden py-12 md:py-16 fade-in-up bg-white rounded-lg shadow-sm p-8">
-            <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6 section-title">Resume</h2>
-            <div class="text-center">
-                <p class="text-gray-700 mb-6">
-                    You can view my full resume for a detailed look at my experience and qualifications.
-                </p>
-                <!-- UPDATED: Added link to resume and download attribute -->
-                <a href="ThucCao_Resume.pdf" class="bg-pink-600 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:bg-pink-700 transform transition-all duration-300 hover:scale-105 active:scale-95 text-lg" 
-                   target="_blank" rel="noopener noreferrer">
-                    Resume (PDF)
-                </a>
-                <p class="mt-4 text-gray-600 text-sm">
-                </p>
-            </div>
-        </section>
-
-   <!-- CONTACT --> 
-   <section id="section-contact" class="hidden py-12 md:py-16 bg-white rounded-lg p-6 md:p-8 fade-in-up shadow-sm"> 
-    <div class="text-center"> 
-     <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6 section-title">Get In Touch</h2> 
-     <p class="text-gray-700 mb-8 max-w-lg mx-auto"> 
-      I'd love to connect! If you have any questions, collaboration opportunities, or just want to say hello, please don't hesitate to reach out. 
-     </p> 
-     <div class="flex flex-row flex-wrap justify-center items-center gap-x-6 gap-y-4 md:gap-x-8"> 
-      <a href="mailto:duythuccao@outlook.com" title="Email" class="text-blue-600 hover:text-pink-500 transform transition-all duration-300 hover:scale-110"> 
-       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8"> 
-        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" /> 
-       </svg> 
-      </a> 
-      <a href="https://www.linkedin.com/in/thucduycao/" title="LinkedIn" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-pink-500 transform transition-all duration-300 hover:scale-110"> 
-       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8"> 
-        <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.25 6.5 1.75 1.75 0 016.5 8.25zM19 19h-3v-4.75c0-1.25-.5-2.25-1.75-2.25S12.5 13 12.5 14.25V19h-3v-9h2.9v1.35c.4-.75 1.3-1.35 2.6-1.35 2.8 0 3.5 1.85 3.5 4.25z"></path> 
-       </svg> 
-      </a> 
-      <a href="https://x.com/DuyThucCao" title="X (Twitter)" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-pink-500 transform transition-all duration-300 hover:scale-110"> 
-       <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-8 h-8"> 
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/> 
-       </svg> 
-      </a> 
-     </div> 
-    </div> 
-   </section> 
-  </main> 
-
-  <script> 
-   // SPA Navigation Logic (vanilla JS) 
-   const sections = [ 
-    'hero', 
-    'about',  
-    'resume', 
-    'contact' 
-   ]; 
-
-   function showSection(section) { 
-    sections.forEach(s => { 
-     const el = document.getElementById('section-' + s); 
-     if (el) el.classList.add('hidden'); 
-     
-     // Remove nav-link-active class from other nav items 
-     const nav = document.getElementById('nav-' + s); 
-     if (nav) nav.classList.remove('nav-link-active'); 
-    }); 
-
-    // Show the requested section 
-    const el = document.getElementById('section-' + section); 
-    if (el) el.classList.remove('hidden'); 
-
-    // Set active nav link (for About, Projects, etc.)
-    const nav = document.getElementById('nav-' + section); 
-    if (nav && section !== 'hero') { // Don't apply this style to the main hero link
-        nav.classList.add('nav-link-active');
-    }
-    
-    window.scrollTo(0, 0); 
-   } 
-
-   // Attach click handlers 
-   sections.forEach(section => { 
-    const nav = document.getElementById('nav-' + section); 
-    if (nav) { 
-     nav.addEventListener('click', function(e) { 
-      e.preventDefault(); 
-      showSection(section); 
-      // Update hash in URL for better history/linking
-      window.history.pushState(null, '', '#' + section);
-     }); 
-    } 
-   }); 
-   // For in-page internal nav links 
-   document.querySelectorAll('.nav-internal').forEach(link => { 
-    link.addEventListener('click', function(e) { 
-     const hash = this.getAttribute('href'); 
-     if (hash && hash.startsWith('#')) { 
-      const page = hash.substring(1); 
-      if (sections.includes(page)) { 
-       e.preventDefault(); 
-       showSection(page); 
-       // Update hash in URL for better history/linking
-       window.history.pushState(null, '', '#' + page);
-      } 
-     } 
-    }); 
-   }); 
-
-   // SPA: Show section based on hash (if any) 
-   function handleHash() { 
-    const hash = window.location.hash.replace('#', ''); 
-    if (sections.includes(hash)) { 
-     showSection(hash); 
-    } else { 
-     showSection('hero'); 
-    } 
-   } 
-   
-   // Listen for back/forward browser navigation
-   window.addEventListener('popstate', handleHash);
-   // Handle initial page load
-   window.addEventListener('DOMContentLoaded', handleHash); 
-  </script> 
- </body> 
- </html>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="hero band"><div class="in">
+<nav aria-label="Main"><a href="#top" id="top">Thuc Cao</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#background">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<h1>Thuc Cao</h1>
+<div>
+<p class="lead">I build forecasting and risk models, then check whether they hold up on data they have never seen.</p>
+<p class="sub">Data Science Associate at 3Kalo Texas Corp in Garland, Texas. B.S. in Data Science from Rutgers University.</p>
+<p class="btns"><a href="ThucCao_Resume.pdf">CV (PDF)</a><a href="https://github.com/DuyThucCao">GitHub</a><a href="https://www.linkedin.com/in/thucduycao/">LinkedIn</a></p>
+</div>
+</div>
+<figure>
+<div class="plot"><div class="lv" aria-hidden="true"><span style="top:15.2%">+2%</span><span style="top:45.5%">0</span><span style="top:75.8%">−2%</span></div>
+<svg viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Daily portfolio returns in 2023 and 2024 with the forecast 95% Value-at-Risk line below them. Returns fell below the line on 27 of 501 days.">
+<path d="M0 181.8H1000" stroke="#8fa0f5" stroke-width="1"/>
+<path d="M0.0 181.8V201.7M2.0 181.8V138.1M4.0 181.8V255.9M6.0 181.8V56.5M8.0 181.8V196.3M10.0 181.8V140.7M12.0 181.8V114.2M14.0 181.8V167.0M16.0 181.8V153.6M18.0 181.8V194.9M20.0 181.8V275.7M22.0 181.8V224.8M24.0 181.8V82.0M26.0 181.8V107.0M28.0 181.8V193.3M30.0 181.8V172.1M32.0 181.8V130.5M34.0 181.8V182.4M36.0 181.8V251.4M38.0 181.8V98.8M40.0 181.8V123.4M42.0 181.8V125.3M44.0 181.8V218.0M46.0 181.8V218.6M48.0 181.8V97.7M50.0 181.8V230.3M52.0 181.8V233.7M54.0 181.8V166.0M56.0 181.8V108.3M58.0 181.8V193.3M60.0 181.8V175.7M62.0 181.8V259.9M64.0 181.8V190.8M66.0 181.8V300.2M68.0 181.8V193.0M70.0 181.8V143.5M72.0 181.8V243.7M74.0 181.8V173.6M76.0 181.8V199.1M78.0 181.8V206.4M80.0 181.8V149.5M82.0 181.8V84.8M84.0 181.8V173.0M86.0 181.8V288.4M88.0 181.8V180.6M90.0 181.8V310.2M92.0 181.8V269.7M94.0 181.8V222.7M96.0 181.8V78.6M98.0 181.8V232.7M100.0 181.8V70.8M102.0 181.8V270.9M104.0 181.8V127.4M106.0 181.8V102.8M108.0 181.8V281.6M110.0 181.8V166.4M112.0 181.8V148.1M114.0 181.8V163.7M116.0 181.8V202.0M118.0 181.8V102.3M120.0 181.8V150.6M122.0 181.8V106.4M124.0 181.8V158.8M126.0 181.8V212.6M128.0 181.8V179.1M130.0 181.8V157.9M132.0 181.8V178.8M134.0 181.8V177.4M136.0 181.8V199.5M138.0 181.8V100.8M140.0 181.8V191.4M142.0 181.8V154.7M144.0 181.8V182.0M146.0 181.8V178.2M148.0 181.8V210.9M150.0 181.8V180.8M152.0 181.8V182.1M154.0 181.8V281.3M156.0 181.8V202.1M158.0 181.8V88.0M160.0 181.8V121.8M162.0 181.8V178.8M164.0 181.8V254.5M166.0 181.8V224.6M168.0 181.8V231.5M170.0 181.8V65.9M172.0 181.8V183.2M174.0 181.8V215.9M176.0 181.8V160.6M178.0 181.8V198.3M180.0 181.8V194.0M182.0 181.8V154.4M184.0 181.8V217.3M186.0 181.8V111.5M188.0 181.8V129.2M190.0 181.8V184.1M192.0 181.8V174.0M194.0 181.8V255.9M196.0 181.8V234.2M198.0 181.8V127.8M200.0 181.8V110.7M202.0 181.8V183.1M204.0 181.8V206.1M206.0 181.8V126.1M208.0 181.8V99.4M210.0 181.8V195.9M212.0 181.8V172.6M214.0 181.8V209.9M216.0 181.8V148.0M218.0 181.8V166.5M220.0 181.8V130.5M222.0 181.8V146.0M224.0 181.8V186.0M226.0 181.8V100.5M228.0 181.8V202.8M230.0 181.8V213.1M232.0 181.8V213.8M234.0 181.8V165.6M236.0 181.8V221.4M238.0 181.8V210.8M240.0 181.8V127.2M242.0 181.8V188.7M244.0 181.8V137.3M246.0 181.8V111.6M248.0 181.8V187.3M250.0 181.8V197.4M252.0 181.8V223.0M254.0 181.8V207.8M256.0 181.8V155.3M258.0 181.8V150.7M260.0 181.8V146.9M262.0 181.8V144.3M264.0 181.8V172.5M266.0 181.8V149.7M268.0 181.8V125.4M270.0 181.8V168.8M272.0 181.8V186.4M274.0 181.8V172.5M276.0 181.8V161.2M278.0 181.8V170.9M280.0 181.8V194.1M282.0 181.8V226.8M284.0 181.8V139.1M286.0 181.8V181.6M288.0 181.8V191.5M290.0 181.8V252.9M292.0 181.8V199.1M294.0 181.8V220.9M296.0 181.8V125.9M298.0 181.8V202.3M300.0 181.8V223.4M302.0 181.8V180.8M304.0 181.8V181.5M306.0 181.8V148.0M308.0 181.8V248.2M310.0 181.8V221.3M312.0 181.8V227.5M314.0 181.8V178.7M316.0 181.8V143.5M318.0 181.8V207.3M320.0 181.8V118.6M322.0 181.8V256.9M324.0 181.8V137.6M326.0 181.8V147.9M328.0 181.8V102.8M330.0 181.8V164.4M332.0 181.8V200.6M334.0 181.8V156.7M336.0 181.8V214.1M338.0 181.8V217.3M340.0 181.8V205.7M342.0 181.8V173.3M344.0 181.8V146.6M346.0 181.8V209.7M348.0 181.8V176.0M350.0 181.8V139.2M352.0 181.8V249.4M354.0 181.8V171.8M356.0 181.8V186.2M358.0 181.8V230.2M360.0 181.8V268.9M362.0 181.8V196.8M364.0 181.8V158.7M366.0 181.8V265.0M368.0 181.8V188.8M370.0 181.8V144.2M372.0 181.8V205.9M374.0 181.8V181.2M376.0 181.8V265.8M378.0 181.8V134.5M380.0 181.8V165.1M382.0 181.8V107.1M384.0 181.8V158.2M386.0 181.8V153.5M388.0 181.8V166.1M390.0 181.8V212.3M392.0 181.8V198.6M394.0 181.8V124.2M396.0 181.8V183.8M398.0 181.8V257.3M400.0 181.8V239.1M402.0 181.8V255.8M404.0 181.8V201.6M406.0 181.8V145.0M408.0 181.8V241.0M410.0 181.8V247.7M412.0 181.8V233.5M414.0 181.8V112.4M416.0 181.8V136.4M418.0 181.8V123.8M420.0 181.8V68.4M422.0 181.8V125.2M424.0 181.8V162.8M426.0 181.8V162.2M428.0 181.8V172.5M430.0 181.8V238.7M432.0 181.8V93.2M434.0 181.8V185.7M436.0 181.8V84.1M438.0 181.8V167.2M440.0 181.8V159.8M442.0 181.8V178.3M444.0 181.8V133.2M446.0 181.8V189.2M448.0 181.8V156.0M450.0 181.8V171.0M452.0 181.8V199.3M454.0 181.8V185.7M456.0 181.8V170.6M458.0 181.8V137.8M460.0 181.8V152.1M462.0 181.8V207.2M464.0 181.8V182.6M466.0 181.8V207.3M468.0 181.8V146.7M470.0 181.8V151.9M472.0 181.8V143.6M474.0 181.8V147.6M476.0 181.8V95.9M478.0 181.8V173.1M480.0 181.8V198.5M482.0 181.8V161.3M484.0 181.8V145.4M486.0 181.8V275.4M488.0 181.8V117.5M490.0 181.8V166.0M492.0 181.8V159.7M494.0 181.8V167.9M496.0 181.8V171.1M498.0 181.8V194.1M500.0 181.8V197.7M502.0 181.8V225.2M504.0 181.8V184.3M506.0 181.8V175.0M508.0 181.8V99.9M510.0 181.8V191.5M512.0 181.8V151.1M514.0 181.8V181.5M516.0 181.8V182.5M518.0 181.8V203.2M520.0 181.8V203.6M522.0 181.8V135.8M524.0 181.8V103.5M526.0 181.8V158.2M528.0 181.8V170.0M530.0 181.8V177.7M532.0 181.8V162.1M534.0 181.8V187.2M536.0 181.8V141.5M538.0 181.8V173.1M540.0 181.8V259.6M542.0 181.8V121.3M544.0 181.8V146.4M546.0 181.8V188.2M548.0 181.8V164.9M550.0 181.8V133.9M552.0 181.8V184.9M554.0 181.8V149.7M556.0 181.8V185.1M558.0 181.8V263.5M560.0 181.8V124.9M562.0 181.8V137.8M564.0 181.8V203.8M566.0 181.8V215.0M568.0 181.8V182.1M570.0 181.8V66.8M572.0 181.8V169.6M574.0 181.8V201.2M576.0 181.8V177.2M578.0 181.8V192.9M580.0 181.8V172.7M582.0 181.8V126.3M584.0 181.8V182.0M586.0 181.8V245.7M588.0 181.8V144.0M590.0 181.8V138.3M592.0 181.8V213.8M594.0 181.8V185.5M596.0 181.8V121.5M598.0 181.8V195.5M600.0 181.8V202.1M602.0 181.8V222.8M604.0 181.8V156.9M606.0 181.8V148.2M608.0 181.8V136.5M610.0 181.8V161.4M612.0 181.8V203.7M614.0 181.8V204.0M616.0 181.8V180.2M618.0 181.8V123.6M620.0 181.8V176.9M622.0 181.8V201.5M624.0 181.8V237.9M626.0 181.8V178.5M628.0 181.8V263.8M630.0 181.8V121.0M632.0 181.8V181.1M634.0 181.8V175.8M636.0 181.8V256.4M638.0 181.8V157.5M640.0 181.8V270.6M642.0 181.8V240.6M644.0 181.8V192.5M646.0 181.8V211.6M648.0 181.8V197.1M650.0 181.8V200.2M652.0 181.8V130.4M654.0 181.8V112.4M656.0 181.8V180.7M658.0 181.8V209.9M660.0 181.8V152.3M662.0 181.8V167.1M664.0 181.8V255.8M666.0 181.8V199.6M668.0 181.8V143.4M670.0 181.8V114.4M672.0 181.8V123.1M674.0 181.8V167.5M676.0 181.8V177.1M678.0 181.8V149.3M680.0 181.8V165.4M682.0 181.8V182.1M684.0 181.8V147.5M686.0 181.8V95.9M688.0 181.8V192.0M690.0 181.8V169.0M692.0 181.8V186.4M694.0 181.8V163.3M696.0 181.8V188.8M698.0 181.8V243.0M700.0 181.8V155.1M702.0 181.8V209.7M704.0 181.8V226.1M706.0 181.8V218.0M708.0 181.8V121.7M710.0 181.8V175.6M712.0 181.8V179.5M714.0 181.8V119.3M716.0 181.8V182.7M718.0 181.8V171.5M720.0 181.8V173.6M722.0 181.8V173.9M724.0 181.8V141.0M726.0 181.8V169.2M728.0 181.8V180.6M730.0 181.8V135.2M732.0 181.8V164.5M734.0 181.8V190.0M736.0 181.8V188.1M738.0 181.8V200.1M740.0 181.8V164.5M742.0 181.8V196.6M744.0 181.8V183.0M746.0 181.8V184.7M748.0 181.8V172.5M750.0 181.8V152.1M752.0 181.8V171.1M754.0 181.8V157.2M756.0 181.8V175.5M758.0 181.8V162.6M760.0 181.8V125.0M762.0 181.8V210.8M764.0 181.8V144.4M766.0 181.8V158.3M768.0 181.8V139.3M770.0 181.8V245.0M772.0 181.8V246.6M774.0 181.8V223.6M776.0 181.8V113.7M778.0 181.8V188.3M780.0 181.8V288.9M782.0 181.8V208.0M784.0 181.8V113.8M786.0 181.8V188.9M788.0 181.8V209.4M790.0 181.8V103.9M792.0 181.8V267.2M794.0 181.8V294.2M796.0 181.8V363.6M798.0 181.8V116.2M800.0 181.8V230.4M802.0 181.8V34.2M804.0 181.8V154.4M806.0 181.8V182.3M808.0 181.8V80.5M810.0 181.8V145.0M812.0 181.8V89.6M814.0 181.8V163.2M816.0 181.8V125.1M818.0 181.8V188.3M820.0 181.8V167.6M822.0 181.8V219.4M824.0 181.8V121.9M826.0 181.8V200.6M828.0 181.8V160.4M830.0 181.8V206.2M832.0 181.8V178.8M834.0 181.8V122.7M836.0 181.8V298.8M838.0 181.8V189.8M840.0 181.8V225.5M842.0 181.8V275.0M844.0 181.8V107.3M846.0 181.8V161.4M848.0 181.8V127.2M850.0 181.8V147.8M852.0 181.8V158.8M854.0 181.8V155.3M856.0 181.8V191.8M858.0 181.8V207.4M860.0 181.8V89.7M862.0 181.8V199.1M864.0 181.8V183.1M866.0 181.8V182.9M868.0 181.8V204.8M870.0 181.8V143.1M872.0 181.8V194.6M874.0 181.8V155.8M876.0 181.8V248.9M878.0 181.8V171.4M880.0 181.8V200.1M882.0 181.8V124.7M884.0 181.8V231.4M886.0 181.8V122.6M888.0 181.8V125.1M890.0 181.8V195.2M892.0 181.8V130.1M894.0 181.8V132.1M896.0 181.8V242.7M898.0 181.8V147.7M900.0 181.8V181.8M902.0 181.8V163.0M904.0 181.8V207.3M906.0 181.8V189.3M908.0 181.8V226.0M910.0 181.8V182.8M912.0 181.8V199.6M914.0 181.8V156.6M916.0 181.8V172.6M918.0 181.8V206.8M920.0 181.8V295.1M922.0 181.8V149.9M924.0 181.8V208.0M926.0 181.8V117.3M928.0 181.8V10.7M930.0 181.8V157.7M932.0 181.8V152.5M934.0 181.8V176.3M936.0 181.8V210.4M938.0 181.8V189.5M940.0 181.8V224.7M942.0 181.8V260.8M944.0 181.8V165.1M946.0 181.8V181.8M948.0 181.8V169.4M950.0 181.8V127.1M952.0 181.8V158.2M954.0 181.8V154.1M956.0 181.8V155.3M958.0 181.8V196.1M960.0 181.8V151.3M962.0 181.8V182.6M964.0 181.8V190.4M966.0 181.8V151.5M968.0 181.8V204.5M970.0 181.8V182.0M972.0 181.8V216.0M974.0 181.8V214.3M976.0 181.8V166.1M978.0 181.8V217.0M980.0 181.8V177.1M982.0 181.8V181.2M984.0 181.8V209.1M986.0 181.8V344.1M988.0 181.8V186.8M990.0 181.8V99.9M992.0 181.8V138.1M994.0 181.8V125.6M996.0 181.8V174.0M998.0 181.8V236.3M1000.0 181.8V252.0" stroke="#8fa0f5" stroke-width="1.3"/>
+<path d="M0.0 337.9L2.0 337.9L4.0 337.9L6.0 337.9L8.0 337.9L10.0 336.7L12.0 336.7L14.0 336.7L16.0 336.7L18.0 336.7L20.0 320.8L22.0 321.9L24.0 321.3L26.0 322.9L28.0 323.3L30.0 321.0L32.0 319.9L34.0 319.6L36.0 318.6L38.0 318.9L40.0 316.2L42.0 316.2L44.0 316.1L46.0 315.2L48.0 314.4L50.0 312.3L52.0 311.7L54.0 311.3L56.0 310.1L58.0 311.1L60.0 305.6L62.0 304.2L64.0 305.7L66.0 304.2L68.0 309.4L70.0 307.4L72.0 306.5L74.0 306.7L76.0 305.1L78.0 303.7L80.0 297.0L82.0 296.2L84.0 300.5L86.0 298.8L88.0 303.3L90.0 301.1L92.0 307.9L94.0 309.5L96.0 307.9L98.0 311.4L100.0 312.6L102.0 316.6L104.0 317.5L106.0 316.4L108.0 317.1L110.0 319.3L112.0 316.7L114.0 314.8L116.0 312.5L118.0 310.4L120.0 309.6L122.0 307.9L124.0 308.9L126.0 307.0L128.0 305.4L130.0 300.4L132.0 298.9L134.0 297.1L136.0 295.4L138.0 293.9L140.0 292.3L142.0 290.4L144.0 289.2L146.0 287.6L148.0 286.1L150.0 276.7L152.0 275.0L154.0 273.4L156.0 280.5L158.0 278.8L160.0 286.3L162.0 287.1L164.0 284.9L166.0 286.9L168.0 286.1L170.0 284.5L172.0 292.8L174.0 290.2L176.0 288.5L178.0 286.5L180.0 283.2L182.0 281.3L184.0 279.9L186.0 279.0L188.0 281.2L190.0 278.4L192.0 276.3L194.0 274.4L196.0 277.1L198.0 277.4L200.0 276.3L202.0 278.5L204.0 276.3L206.0 274.7L208.0 275.4L210.0 277.8L212.0 275.8L214.0 273.8L216.0 272.5L218.0 271.6L220.0 263.5L222.0 263.9L224.0 263.1L226.0 261.3L228.0 265.3L230.0 261.6L232.0 260.7L234.0 259.9L236.0 258.3L238.0 258.1L240.0 253.0L242.0 253.9L244.0 252.1L246.0 252.2L248.0 254.9L250.0 251.7L252.0 250.2L254.0 250.3L256.0 249.3L258.0 248.1L260.0 246.1L262.0 245.5L264.0 245.2L266.0 243.5L268.0 242.8L270.0 242.2L272.0 240.6L274.0 239.0L276.0 237.5L278.0 236.3L280.0 232.0L282.0 230.8L284.0 232.7L286.0 233.2L288.0 231.6L290.0 230.7L292.0 236.9L294.0 235.8L296.0 236.5L298.0 238.4L300.0 239.1L302.0 239.8L304.0 238.2L306.0 236.6L308.0 236.3L310.0 241.1L312.0 241.4L314.0 242.4L316.0 240.7L318.0 240.7L320.0 240.4L322.0 243.1L324.0 247.7L326.0 247.8L328.0 247.2L330.0 255.0L332.0 253.2L334.0 251.7L336.0 250.4L338.0 249.8L340.0 247.8L342.0 246.8L344.0 245.1L346.0 244.7L348.0 244.1L350.0 240.7L352.0 241.0L354.0 244.6L356.0 243.1L358.0 241.5L360.0 243.8L362.0 250.2L364.0 248.7L366.0 247.5L368.0 252.8L370.0 253.8L372.0 253.4L374.0 252.2L376.0 250.4L378.0 255.8L380.0 256.5L382.0 254.9L384.0 258.3L386.0 256.9L388.0 255.7L390.0 253.0L392.0 252.2L394.0 250.8L396.0 252.2L398.0 250.5L400.0 255.0L402.0 256.3L404.0 259.5L406.0 258.0L408.0 257.3L410.0 259.4L412.0 261.4L414.0 261.8L416.0 264.0L418.0 263.7L420.0 265.3L422.0 273.8L424.0 273.9L426.0 271.7L428.0 269.7L430.0 267.0L432.0 267.6L434.0 271.8L436.0 269.4L438.0 274.7L440.0 272.5L442.0 270.4L444.0 268.0L446.0 267.6L448.0 265.4L450.0 262.7L452.0 260.7L454.0 259.0L456.0 257.1L458.0 255.2L460.0 253.9L462.0 252.8L464.0 251.7L466.0 249.9L468.0 249.0L470.0 247.3L472.0 246.4L474.0 246.2L476.0 245.6L478.0 251.6L480.0 249.0L482.0 247.6L484.0 246.2L486.0 245.8L488.0 253.7L490.0 256.4L492.0 254.7L494.0 253.2L496.0 251.5L498.0 249.8L500.0 247.1L502.0 245.8L504.0 246.5L506.0 244.9L508.0 243.3L510.0 248.3L512.0 246.8L514.0 246.0L516.0 244.4L518.0 242.9L520.0 240.9L522.0 240.1L524.0 240.7L526.0 245.4L528.0 244.2L530.0 242.3L532.0 240.8L534.0 239.6L536.0 238.2L538.0 238.4L540.0 235.2L542.0 241.4L544.0 243.3L546.0 242.7L548.0 241.2L550.0 241.1L552.0 241.7L554.0 240.2L556.0 239.7L558.0 238.3L560.0 245.4L562.0 246.7L564.0 246.7L566.0 245.7L568.0 245.5L570.0 243.6L572.0 253.5L574.0 251.8L576.0 250.6L578.0 248.9L580.0 247.7L582.0 246.2L584.0 247.2L586.0 245.6L588.0 248.4L590.0 247.8L592.0 247.7L594.0 247.3L596.0 245.9L598.0 247.3L600.0 245.7L602.0 244.8L604.0 245.2L606.0 244.2L608.0 243.5L610.0 243.3L612.0 242.1L614.0 241.4L616.0 240.7L618.0 239.4L620.0 240.5L622.0 239.1L624.0 238.4L626.0 240.8L628.0 239.4L630.0 246.4L632.0 247.8L634.0 246.4L636.0 244.9L638.0 249.0L640.0 248.0L642.0 253.7L644.0 255.2L646.0 253.7L648.0 252.9L650.0 252.4L652.0 251.2L654.0 251.6L656.0 253.7L658.0 252.1L660.0 251.1L662.0 250.1L664.0 248.7L666.0 252.3L668.0 251.1L670.0 250.5L672.0 252.4L674.0 253.4L676.0 251.9L678.0 250.3L680.0 249.0L682.0 247.6L684.0 246.2L686.0 245.6L688.0 250.1L690.0 248.2L692.0 246.9L694.0 245.5L696.0 244.3L698.0 243.1L700.0 245.5L702.0 244.6L704.0 244.2L706.0 244.9L708.0 244.9L710.0 246.4L712.0 245.1L714.0 243.7L716.0 245.4L718.0 244.1L720.0 242.1L722.0 240.9L724.0 239.7L726.0 239.7L728.0 238.6L730.0 236.4L732.0 237.0L734.0 235.9L736.0 234.9L738.0 233.9L740.0 232.4L742.0 231.5L744.0 230.8L746.0 229.8L748.0 228.8L750.0 225.6L752.0 225.4L754.0 224.4L756.0 223.9L758.0 222.9L760.0 218.9L762.0 222.2L764.0 222.8L766.0 223.2L768.0 222.5L770.0 225.0L772.0 229.9L774.0 234.4L776.0 235.5L778.0 238.3L780.0 240.1L782.0 250.7L784.0 249.8L786.0 251.8L788.0 250.1L790.0 251.6L792.0 255.0L794.0 260.3L796.0 269.5L798.0 291.4L800.0 306.2L802.0 303.4L804.0 315.1L806.0 310.0L808.0 304.6L810.0 307.6L812.0 303.2L814.0 304.7L816.0 299.7L818.0 297.2L820.0 291.7L822.0 287.3L824.0 284.8L826.0 283.7L828.0 280.1L830.0 276.1L832.0 273.3L834.0 269.7L836.0 269.6L838.0 281.7L840.0 278.2L842.0 276.8L844.0 282.6L846.0 283.4L848.0 279.6L850.0 278.4L852.0 275.6L854.0 272.4L856.0 269.5L858.0 266.4L860.0 263.6L862.0 269.3L864.0 266.5L866.0 263.3L868.0 260.3L870.0 258.0L872.0 256.6L874.0 254.2L876.0 252.2L878.0 256.5L880.0 253.5L882.0 251.6L884.0 252.8L886.0 254.2L888.0 255.5L890.0 256.2L892.0 253.9L894.0 254.1L896.0 254.2L898.0 257.1L900.0 255.4L902.0 252.6L904.0 250.3L906.0 249.1L908.0 246.9L910.0 248.0L912.0 245.6L914.0 244.1L916.0 242.6L918.0 240.5L920.0 239.3L922.0 258.1L924.0 256.1L926.0 254.5L928.0 256.5L930.0 284.8L932.0 281.0L934.0 277.6L936.0 273.8L938.0 271.4L940.0 267.1L942.0 266.4L944.0 270.7L946.0 267.6L948.0 264.5L950.0 261.7L952.0 261.7L954.0 259.3L956.0 257.2L958.0 255.2L960.0 252.7L962.0 251.1L964.0 248.8L966.0 246.9L968.0 245.6L970.0 243.8L972.0 241.8L974.0 242.1L976.0 242.2L978.0 240.4L980.0 240.9L982.0 238.9L984.0 237.1L986.0 237.1L988.0 271.3L990.0 266.4L992.0 269.3L994.0 267.9L996.0 267.6L998.0 264.7L1000.0 265.4" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M90.0 310.2h0M154.0 281.3h0M290.0 252.9h0M308.0 248.2h0M322.0 256.9h0M352.0 249.4h0M360.0 268.9h0M366.0 265.0h0M376.0 265.8h0M398.0 257.3h0M486.0 275.4h0M540.0 259.6h0M558.0 263.5h0M586.0 245.7h0M628.0 263.8h0M636.0 256.4h0M640.0 270.6h0M664.0 255.8h0M770.0 245.0h0M772.0 246.6h0M780.0 288.9h0M792.0 267.2h0M794.0 294.2h0M796.0 363.6h0M836.0 298.8h0M920.0 295.1h0M986.0 344.1h0" stroke="#ffa58a" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+<div class="tk" aria-hidden="true"><span style="left:0.0%">Jan 2023</span><span style="left:24.8%">Jul 2023</span><span style="left:50.0%">Jan 2024</span><span style="left:74.8%">Jul 2024</span></div>
+<figcaption>One of my backtests. Bars are daily returns of a four-ETF portfolio, and the <strong>white line</strong> is the loss my model expected to be exceeded on 5% of days. It was exceeded on <b>27 of 501 days</b>, or 5.4%. <a href="https://github.com/DuyThucCao/market-volatility-risk-assessment">See the code</a>.</figcaption>
+</figure>
+</div></header>
+<main>
+<section class="band" id="work"><div class="in">
+<h2>Projects</h2>
+<div class="work">
+<article><h3>Receivables risk engine</h3><p class="fig"><b>96.1%</b> of 741 simulated weeks fell inside the 95% cash forecast band</p><p>Reconciles claims, remittances and bank deposits across 163,218 simulated records, then forecasts 13 weeks of cash with a Markov chain, survival analysis and Monte Carlo. All 24 control checks tie to the cent.</p><p class="tools">Python, SQL, PostgreSQL, Streamlit</p><p class="go"><a href="https://github.com/DuyThucCao/receivables-recon-risk-engine">Code<span class="v"> for Receivables risk engine</span></a></p></article>
+<article><h3>GDP growth forecasting</h3><p class="fig"><b>53%</b> lower error than a random walk, four quarters ahead</p><p>Six models on 24 FRED series, from a PCA diffusion index to Ridge and Lasso. The plain historical average did just as well as Ridge, so the extra predictors brought no clear gain.</p><p class="tools">Python, scikit-learn, statsmodels</p><p class="go"><a href="https://github.com/DuyThucCao/gdp-growth-forecasting">Code<span class="v"> for GDP growth forecasting</span></a></p></article>
+<article><h3>Market volatility and the Fed</h3><p class="fig"><b>1.47%</b> average move on Fed rate-change days, against 0.76% on days with no event</p><p>A Student-t GARCH model of daily Value-at-Risk, tested out of sample, with FOMC, CPI and GDP dates mapped to trading days.</p><p class="tools">Python, arch, Streamlit</p><p class="go"><a href="https://github.com/DuyThucCao/market-volatility-risk-assessment">Code<span class="v"> for Market volatility and the Fed</span></a></p></article>
+<article><h3>NBA models against the market</h3><p class="fig"><b>19,822</b> games used to compare a model with closing betting odds</p><p>The market won: Brier score 0.2055 against 0.2141 for a walk-forward Elo and logistic model, which added no information beyond the closing price.</p><p class="tools">Python, Elo, logistic regression</p><p class="go"><a href="https://github.com/DuyThucCao/nba-win-probability-markets">Code<span class="v"> for NBA models against the market</span></a></p></article>
+<article><h3>Risk-aware portfolio optimizer</h3><p class="fig"><b>27%</b> annual turnover, against 306% for plain mean-variance</p><p>Trading costs, turnover limits and a CVaR cap gave the lowest volatility and drawdown from 2019 to 2025. They did not beat equal weight on Sharpe ratio.</p><p class="tools">Python, CVXPY, Streamlit</p><p class="go"><a href="https://github.com/DuyThucCao/risk-aware-portfolio-optimizer">Code<span class="v"> for Risk-aware portfolio optimizer</span></a></p></article>
+<article><h3>Healthcare billing analysis</h3><p class="fig"><b>0.03%</b> of billing variance explained by a regression on 55,392 synthetic encounters</p><p>A null result, tested claim by claim. Age, condition, insurer and admission type say almost nothing about cost in this data set.</p><p class="tools">R, tidymodels, R Markdown</p><p class="go"><a href="https://github.com/DuyThucCao/healthcare-data-analysis">Code<span class="v"> for Healthcare billing analysis</span></a> <a href="https://duythuccao.github.io/healthcare-data-analysis/report.html">Report<span class="v"> on Healthcare billing analysis</span></a></p></article>
+</div>
+</div></section>
+<section class="band tint" id="experience"><div class="in">
+<h2>Experience and education</h2>
+<div class="job"><div><h3>Data Science Associate</h3><p>3Kalo Texas Corp, Garland, TX<br>August 2026 to present</p></div><ul>
+<li>Built an operations management system in Python, SQL Server and Streamlit that brings sales, production, cost and labor records into one reporting layer used daily.</li>
+<li>Developed demand, safety-stock and capacity forecasts that flag stockout and excess inventory risk for weekly planning.</li>
+<li>Automated Power BI dashboards that replaced scattered manual spreadsheets in daily production meetings.</li></ul></div>
+<div class="job"><div><h3>Data Analyst Intern</h3><p>Vantara Systems, New York, NY<br>June to August 2025</p></div><ul>
+<li>Cut stakeholder reporting time by 35% with KPI reports in Power BI, SQL and Excel.</li>
+<li>Reduced data-quality errors by 25% and manual preparation time by 30% through validation and automated cleaning.</li></ul></div>
+<div class="job"><div><h3>Data Engineer Intern</h3><p>Hitachi Digital Services, Ho Chi Minh City<br>June to August 2024</p></div><ul>
+<li>Improved chatbot task-resolution accuracy by 10% with Python intent classification and routing models.</li>
+<li>Cut development turnaround by 20% through weekly reviews of test findings.</li></ul></div>
+<div class="job"><div><h3>Rutgers University</h3><p>New Brunswick, NJ<br>Graduated May 2026</p></div><p>B.S. in Data Science, with minors in Economics and Statistics. Coursework in econometrics, regression, forecasting, mathematical statistics and stochastic processes.</p></div>
+<div class="job"><div><h3>Edmonds College</h3><p>Lynnwood, WA<br>Graduated June 2024</p></div><p>A.S. in Computer Science.</p></div>
+</div></section>
+<section class="band" id="background"><div class="in two">
+<div><h2>Skills</h2><dl>
+<dt>Programming and data</dt><dd>Python (pandas, NumPy, statsmodels, scikit-learn), SQL, PostgreSQL, SQL Server, R (tidyverse), Git</dd>
+<dt>Statistics and modeling</dt><dd>Regression, time series, GARCH, PCA, Value-at-Risk, Markov chains, Monte Carlo, survival analysis, bootstrap</dd>
+<dt>Reporting</dt><dd>Power BI, Tableau, Streamlit, Plotly, ggplot2, Matplotlib, Excel, PowerPoint, Stata, SAS</dd></dl></div>
+<div><h2>About me</h2>
+<p>I studied computer science in Washington State, then data science, economics and statistics at Rutgers, where I was part of the Rutgers Consulting Group and the Quantitative Finance Club. I always compare a model with a simple benchmark, and several projects here report that the benchmark won.</p>
+<p style="margin-top:18px">I speak Vietnamese and English. Outside work I hike and play tennis, badminton and table tennis.</p></div>
+</div></section>
+</main>
+<section class="band end" id="contact"><div class="in">
+<h2>Contact</h2>
+<p>Email is the best way to reach me, about work, research or a question on any project here.</p>
+<a class="mail" href="mailto:duythuccao@outlook.com">duythuccao@outlook.com</a>
+<footer><a href="https://www.linkedin.com/in/thucduycao/">LinkedIn</a><a href="https://github.com/DuyThucCao">GitHub</a><a href="ThucCao_Resume.pdf">CV (PDF)</a><a href="https://github.com/DuyThucCao/student-performance-analysis">More: student performance analysis</a></footer>
+</div></section>
+</body>
+</html>
