@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://duythuccao.github.io/">
 <meta property="og:title" content="Thuc Cao | Data Science, Econometrics &amp; Quantitative Risk">
-<meta property="og:description" content="Forecasting, SQL reconciliation, and quantitative risk systems in Python, SQL, and R—verified out of sample.">
+<meta property="og:description" content="Forecasting, SQL reconciliation, and quantitative risk systems in Python, SQL, and R—evaluated out of sample.">
 <meta property="og:image" content="https://duythuccao.github.io/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -107,9 +107,9 @@ nav a:first-child{margin-right:auto;font-weight:700;opacity:1;font-size:18px;let
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px;margin-bottom:clamp(24px,3vw,36px)}
 .sec-head h2{margin-bottom:0}
 .filters{display:flex;flex-wrap:wrap;gap:8px}
-.fbtn{background:transparent;color:var(--soft);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font:600 13.5px/1.2 inherit;cursor:pointer;transition:all .15s}
+.fbtn{background:transparent;color:var(--soft);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:13.5px;font-weight:600;line-height:1.2;cursor:pointer;transition:all .15s}
 .fbtn:hover{border-color:var(--link);color:var(--ink)}
-.fbtn.active{background:var(--link);border-color:var(--link);color:#fff}
+.fbtn.active{background:var(--link);border-color:var(--link);color:var(--bg)}
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 44px}
 article{display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--ink);padding-top:16px}
 article[hidden]{display:none}
@@ -169,7 +169,7 @@ footer a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
     <h1>Thuc Cao</h1>
   </div>
   <div>
-    <p class="lead">Econometric, forecasting, and quantitative risk systems—reconciled to the cent and verified out of sample.</p>
+    <p class="lead">Econometric, forecasting, and quantitative risk systems—built around cent-level reconciliation and out-of-sample model evaluation.</p>
     <p class="sub">B.S. in Data Science with minors in Economics &amp; Statistics, Rutgers University (May 2026). Building SQL/Python data layers, time-series risk models, and executive BI dashboards.</p>
     <p class="btns">
       <a href="ThucCao_Resume.pdf">CV (PDF)</a>
@@ -203,10 +203,10 @@ footer a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
   <div class="hero-kpis">
     <div class="hk"><b>501 days</b><span>Rolling out-of-sample horizon</span></div>
     <div class="hk"><b>27 (5.4%)</b><span>VaR breaches vs. 5.0% target</span></div>
-    <div class="hk"><b>p = 0.69</b><span>Kupiec POF calibration test</span></div>
+    <div class="hk"><b>p = 0.69</b><span>Kupiec test of unconditional breach frequency</span></div>
     <div class="hk"><b>$13,920</b><span>Median daily 95% VaR on $1M</span></div>
   </div>
-  <figcaption class="chart-foot">Live data from <a href="https://github.com/DuyThucCao/market-volatility-risk-assessment">Market Volatility Risk Assessment</a>: equal-weight SPY, XLK, XLF, and XLV portfolio refitted every 5 trading days using strictly past returns.</figcaption>
+  <figcaption class="chart-foot">Historical backtest data from <a href="https://github.com/DuyThucCao/market-volatility-risk-assessment">Market Volatility Risk Assessment</a>: equal-weight SPY, XLK, XLF, and XLV portfolio refitted every 5 trading days using strictly past returns.</figcaption>
 </figure>
 </div>
 </header>
@@ -260,7 +260,7 @@ footer a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
       <span class="cat-tag">Macroeconometrics · Time Series</span>
       <h3>U.S. GDP Growth Forecasting</h3>
       <p class="fig"><b>53%</b>lower 4-quarter MSFE for Ridge vs. random walk across 24 FRED macro series</p>
-      <p>Benchmarked 6 forecasting models (PCA 3-factor diffusion index, Ridge, Lasso, random walk, drift, naive mean) in an expanding-window out-of-sample design from 2015 onward. Documented in a written research paper that a naive historical mean matched Ridge, showing added macro indicators yielded no clear gain over the mean.</p>
+      <p>Benchmarked 6 forecasting models (PCA 3-factor diffusion index, Ridge, Lasso, random walk, drift, naive mean) in an expanding-window pseudo out-of-sample design from 2015 onward using revised FRED data. Documented in a written research paper that a naive historical mean matched Ridge, showing added macro indicators yielded no clear gain over the mean.</p>
       <p class="tools">Python, scikit-learn, statsmodels, FRED</p>
       <p class="go">
         <a href="https://github.com/DuyThucCao/gdp-growth-forecasting">Source Code<span class="v"> for U.S. GDP Growth Forecasting</span></a>
@@ -272,7 +272,7 @@ footer a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
       <span class="cat-tag">Prediction Markets · Walk-Forward Testing</span>
       <h3>NBA Win Probability vs. Betting Markets</h3>
       <p class="fig"><b>19,822</b>games audited against Basketball-Reference with 24 date and score errors fixed</p>
-      <p>Tested market efficiency by comparing a walk-forward Elo and logistic model against no-vig closing moneyline probabilities across 11 test seasons (11 unit tests). Forecast encompassing tests confirmed closing odds beat the model (Brier 0.2055 vs. 0.2141), while opening-line disagreement correlated with subsequent line moves (slope 0.071; rested games 0.042).</p>
+      <p>Tested market efficiency by comparing a walk-forward Elo and logistic model against no-vig closing moneyline probabilities across 13,486 held-out games over 11 test seasons (11 unit tests). Closing odds beat the model (Brier 0.2055 vs. 0.2141), with no incremental signal detected in this sample, while opening-line disagreement correlated with subsequent line moves (slope 0.071; rested games 0.042), not evidence of a tradable edge.</p>
       <p class="tools">Python, Elo, Logistic Regression, unittest</p>
       <p class="go"><a href="https://github.com/DuyThucCao/nba-win-probability-markets">Source Code<span class="v"> for NBA Win Probability vs. Betting Markets</span></a></p>
     </article>
@@ -293,7 +293,7 @@ footer a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
       <span class="cat-tag">Healthcare Analytics · Data Leakage Audit</span>
       <h3>Healthcare Utilization &amp; Billing Audit</h3>
       <p class="fig"><b>5,488</b>repeated admissions caught causing CV leakage (RF AUC dropped 0.60 → 0.50)</p>
-      <p>Cleaned 55,500 synthetic patient encounters into 55,392 valid records in R and tested every billing and utilization hypothesis claim by claim. Confirmed near-zero explained billing variance (R² = 0.0003) and proved that apparent Random Forest predictive lift vanished once duplicated admissions were deduplicated prior to cross-validation.</p>
+      <p>Cleaned 55,500 synthetic patient encounters into 55,392 valid records in R and tested every billing and utilization hypothesis claim by claim. Found near-zero explained billing variance (R² = 0.0003) and observed that apparent Random Forest predictive lift vanished once duplicated admissions were deduplicated prior to cross-validation.</p>
       <p class="tools">R, tidyverse, tidymodels, plotly, R Markdown</p>
       <p class="go">
         <a href="https://github.com/DuyThucCao/healthcare-data-analysis">Source Code<span class="v"> for Healthcare Billing Audit</span></a>
